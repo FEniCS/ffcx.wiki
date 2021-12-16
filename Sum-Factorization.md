@@ -38,3 +38,13 @@ Compute contributions to local tensor
     - fw_0[Nq], fw_1[Nq], .., fw_Q[Nq], Phi_0, Phi_1, Phi_Q
  - Output: Local tensor
    - A[Nd]
+
+
+Depency graph:
+![](https://user-images.githubusercontent.com/15614155/146384144-25c66ebd-195f-40a1-8728-2517a36495e9.png)
+
+
+Data from MK2 can be pre-computed and stored.
+
+Once the kernels are rearranged in micro kernels one can apply the sum-factorization on kernesl 1, 2 and 4 separately.
+
