@@ -40,11 +40,12 @@ Compute contributions to local tensor
    - A[Nd]
 
 
-Depency graph:
+## Depency graph:
+
 ![](https://user-images.githubusercontent.com/15614155/146384144-25c66ebd-195f-40a1-8728-2517a36495e9.png)
 
 
-Data from MK2 can be pre-computed and stored.
+Data from MK2 can be pre-computed and stored, since it only depends on geometry and coordinate element type.
 
 Once the kernels are rearranged in micro kernels one can apply the sum-factorization on kernesl 1, 2 and 4 separately.
 
